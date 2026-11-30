@@ -3,3 +3,4 @@
 Source snapshots from two uploaded November 30, 2026 lists. Individual upstream scripts are never executed.
 
 - **IMPORTED**: PKINet | https://github.com/NUST-Machine-Intelligence-Laboratory/PKINet.git | upstream `a14f606a73296f081856eeef2eb59d5643de68e6` | license: Apache-2.0
+- **IMPORTED**: FADC | https://github.com/Linwei-Chen/FADC.git | upstream `923102e6344d9b90ec427cb15201efd514bf316e` | license: Apache-2.0
