@@ -22,3 +22,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: point2rbox-mmrotate | https://github.com/VisionXLab/point2rbox-mmrotate.git | upstream `97b793577199e80f85f199b6bffb99b03017c4f4` | license: Apache-2.0
 - **IMPORTED**: SHViT | https://github.com/ysj9909/SHViT.git | upstream `6a729ccf18e0b941714b529638bd3d9bacebcef0` | license: MIT
 - **IMPORTED**: FreeKD | https://github.com/Gumpest/FreeKD.git | upstream `e0874f5da980e762577cfb472e76d895ef7261a8` | license: Apache-2.0
+- **IMPORTED**: RT-DETR | https://github.com/lyuwenyu/RT-DETR.git | upstream `df2a96c8c3a098567a1149bf0248da6efe6d495d` | license: Apache-2.0
