@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/uncbiag/SegNext.git
+Upstream commit: 4c45ce8bfa8d3121d36d71f0ff263555805dad89
+Imported as: shallow snapshot
