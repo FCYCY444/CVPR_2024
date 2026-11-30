@@ -47,3 +47,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **Omitted file >20 MiB**: EfficientSAM/weights/efficient_sam_vits.pt.zip
 - **Omitted file >20 MiB**: EfficientSAM/torchscripted_model/efficient_sam_vitt_torchscript.pt
 - **IMPORTED**: EfficientSAM | https://github.com/yformer/EfficientSAM.git | upstream `d525f622e6f640acf5a0fc37c7ca1f243da5bde0` | license: Apache-2.0
+- **IMPORTED**: MVANet | https://github.com/qianyu-dlut/MVANet.git | upstream `edecec5db30c1c40d5204c630ec3779a428795ee` | license: MIT
