@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/why19991/InSeg.git
+Upstream commit: d45ebeb795776d60373c4031b163e2efd693000b
+Imported as: shallow snapshot
