@@ -49,3 +49,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: EfficientSAM | https://github.com/yformer/EfficientSAM.git | upstream `d525f622e6f640acf5a0fc37c7ca1f243da5bde0` | license: Apache-2.0
 - **IMPORTED**: MVANet | https://github.com/qianyu-dlut/MVANet.git | upstream `edecec5db30c1c40d5204c630ec3779a428795ee` | license: MIT
 - **IMPORTED**: GraCo | https://github.com/zhao-yian/GraCo.git | upstream `8001f0fdd9f3382de0328cce111eaa026a932b58` | license: Apache-2.0
+- **IMPORTED**: LAKE-RED | https://github.com/PanchengZhao/LAKE-RED.git | upstream `a2d499dda471766b819a1e407f298f2a18b63a25` | license: Apache-2.0

@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/PanchengZhao/LAKE-RED.git
+Upstream commit: a2d499dda471766b819a1e407f298f2a18b63a25
+Imported as: shallow snapshot
