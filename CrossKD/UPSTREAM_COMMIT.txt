@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/jbwang1997/CrossKD.git
+Upstream commit: 87e156a46259e3a516b65fc6a049b200b9ab0d54
+Imported as: shallow snapshot
