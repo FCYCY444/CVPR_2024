@@ -16,3 +16,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: RADIO | https://github.com/NVlabs/RADIO.git | upstream `4ffaf15d0ff48197c194e306772bdb5fb92db230` | license: NVIDIA Source Code License for RADIO（仅允许非商业使用）
 - **IMPORTED**: retraining-free-quantization | https://github.com/1hunters/retraining-free-quantization.git | upstream `54b2b09ed155682bd29990c1893a9ba74f84e908` | license: MIT
 - **IMPORTED**: CrossKD | https://github.com/jbwang1997/CrossKD.git | upstream `87e156a46259e3a516b65fc6a049b200b9ab0d54` | license: CC BY-NC 4.0（非商业）
+- **IMPORTED**: RISNet | https://github.com/Kki2Eve/RISNet.git | upstream `c1c1a53b8801b809faba042a1ca81230766837d3` | license: MIT

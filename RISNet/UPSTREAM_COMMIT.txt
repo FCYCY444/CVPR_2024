@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/Kki2Eve/RISNet.git
+Upstream commit: c1c1a53b8801b809faba042a1ca81230766837d3
+Imported as: shallow snapshot
