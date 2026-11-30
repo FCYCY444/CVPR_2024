@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/VisionXLab/PointOBB.git
+Upstream commit: e9d02645d91557ac83f86de8d36ab0981185d5ac
+Imported as: shallow snapshot
