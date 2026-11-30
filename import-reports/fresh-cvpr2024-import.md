@@ -30,3 +30,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **Omitted file >20 MiB**: coconut_cvpr2024/static/vis_dense_mask.png
 - **Omitted file >20 MiB**: coconut_cvpr2024/static/vis_simple_mask.png
 - **IMPORTED**: coconut_cvpr2024 | https://github.com/bytedance/coconut_cvpr2024.git | upstream `a7519c920194532699fe86f15bcc964bfd9997bf` | license: Apache-2.0
+- **IMPORTED**: DiverGen | https://github.com/aim-uofa/DiverGen.git | upstream `c7f994b4ac2ebce2a9087c39a2f12cb4e31c0ab4` | license: BSD-2-Clause
