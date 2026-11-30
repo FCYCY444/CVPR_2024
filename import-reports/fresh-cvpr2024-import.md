@@ -6,3 +6,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: FADC | https://github.com/Linwei-Chen/FADC.git | upstream `923102e6344d9b90ec427cb15201efd514bf316e` | license: Apache-2.0
 - **IMPORTED**: YOLO-World | https://github.com/AILab-CVC/YOLO-World.git | upstream `4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b` | license: GPL-3.0
 - **IMPORTED**: DivAlign | https://github.com/msohaildanish/DivAlign.git | upstream `f5218ab35f9833fa28ddf201993ce24728349f85` | license: MIT
+- **IMPORTED**: UniRepLKNet | https://github.com/AILab-CVC/UniRepLKNet.git | upstream `b5677d8fb0e7b8af61eac39c1bf02727f5afc1d5` | license: Apache-2.0
