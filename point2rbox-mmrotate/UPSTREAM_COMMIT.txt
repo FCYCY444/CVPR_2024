@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/VisionXLab/point2rbox-mmrotate.git
+Upstream commit: 97b793577199e80f85f199b6bffb99b03017c4f4
+Imported as: shallow snapshot
