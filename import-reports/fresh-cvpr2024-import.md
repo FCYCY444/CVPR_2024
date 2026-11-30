@@ -7,3 +7,5 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: YOLO-World | https://github.com/AILab-CVC/YOLO-World.git | upstream `4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b` | license: GPL-3.0
 - **IMPORTED**: DivAlign | https://github.com/msohaildanish/DivAlign.git | upstream `f5218ab35f9833fa28ddf201993ce24728349f85` | license: MIT
 - **IMPORTED**: UniRepLKNet | https://github.com/AILab-CVC/UniRepLKNet.git | upstream `b5677d8fb0e7b8af61eac39c1bf02727f5afc1d5` | license: Apache-2.0
+- **Omitted file >20 MiB**: mavrec-code/curriculum learning/configs/aerial_test_aligned_ids.json
+- **IMPORTED**: mavrec-code | https://github.com/MAVREC/mavrec-code.git | upstream `9d74ea7147dc91172c8db7b6f31d258a4bfc1d4b` | license: CC BY 4.0（上游 LICENSE.txt）
