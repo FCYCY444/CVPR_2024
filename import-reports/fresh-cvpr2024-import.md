@@ -26,3 +26,7 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **Omitted file >20 MiB**: HPR/backbone_pth/backbone.pth
 - **IMPORTED**: HPR | https://github.com/ZhaoJingjing713/HPR.git | upstream `ae45ac33ffd8378d9aecd6a1238a8f711f66e2bb` | license: MIT
 - **IMPORTED**: RobustSAM | https://github.com/robustsam/RobustSAM.git | upstream `6f0e2637e58f812985cdf9f403a5d7515a66fe38` | license: MIT
+- **Omitted file >20 MiB**: coconut_cvpr2024/detectron2.zip
+- **Omitted file >20 MiB**: coconut_cvpr2024/static/vis_dense_mask.png
+- **Omitted file >20 MiB**: coconut_cvpr2024/static/vis_simple_mask.png
+- **IMPORTED**: coconut_cvpr2024 | https://github.com/bytedance/coconut_cvpr2024.git | upstream `a7519c920194532699fe86f15bcc964bfd9997bf` | license: Apache-2.0
