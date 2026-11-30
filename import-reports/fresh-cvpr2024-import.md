@@ -14,3 +14,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: WildlifeMapper | https://github.com/UCSB-VRL/WildlifeMapper.git | upstream `0a2d7b93f8e523ceb53ecd799a7636c6a713f951` | license: MIT
 - **IMPORTED**: PointOBB | https://github.com/VisionXLab/PointOBB.git | upstream `e9d02645d91557ac83f86de8d36ab0981185d5ac` | license: MIT
 - **IMPORTED**: RADIO | https://github.com/NVlabs/RADIO.git | upstream `4ffaf15d0ff48197c194e306772bdb5fb92db230` | license: NVIDIA Source Code License for RADIO（仅允许非商业使用）
+- **IMPORTED**: retraining-free-quantization | https://github.com/1hunters/retraining-free-quantization.git | upstream `54b2b09ed155682bd29990c1893a9ba74f84e908` | license: MIT
