@@ -39,3 +39,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: algm-segmenter | https://github.com/tue-mps/algm-segmenter.git | upstream `674eaa290118e290dd7ddf620bed2f98eee771d5` | license: MIT
 - **IMPORTED**: AllSpark | https://github.com/xmed-lab/AllSpark.git | upstream `9da63e2d941597575a706b756b798a3e2723ba16` | license: MIT
 - **IMPORTED**: InSeg | https://github.com/why19991/InSeg.git | upstream `d45ebeb795776d60373c4031b163e2efd693000b` | license: MIT
+- **IMPORTED**: DDFP | https://github.com/Gavinwxy/DDFP.git | upstream `7956c72628218e50be8190dc5aa456b99cbc025e` | license: Apache-2.0
