@@ -36,3 +36,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: SegNext | https://github.com/uncbiag/SegNext.git | upstream `4c45ce8bfa8d3121d36d71f0ff263555805dad89` | license: MIT
 - **IMPORTED**: VSCode | https://github.com/Sssssuperior/VSCode.git | upstream `d0ec32e2f1b2dfd4153afcf2d807476fe2c0ead4` | license: MIT
 - **IMPORTED**: U2Seg | https://github.com/u2seg/U2Seg.git | upstream `8e9c709e5f48c5c22de44291ca6ee6d5a4e12a85` | license: Apache-2.0
+- **IMPORTED**: algm-segmenter | https://github.com/tue-mps/algm-segmenter.git | upstream `674eaa290118e290dd7ddf620bed2f98eee771d5` | license: MIT
