@@ -51,3 +51,6 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: GraCo | https://github.com/zhao-yian/GraCo.git | upstream `8001f0fdd9f3382de0328cce111eaa026a932b58` | license: Apache-2.0
 - **IMPORTED**: LAKE-RED | https://github.com/PanchengZhao/LAKE-RED.git | upstream `a2d499dda471766b819a1e407f298f2a18b63a25` | license: Apache-2.0
 - **IMPORTED**: IFA | https://github.com/niejiahao1998/IFA.git | upstream `4d5cbe65e7ec2376a8cfa79780c772cc8d73c9b0` | license: MIT
+
+The 25 other projects are link-only due to unverified or restricted redistribution terms.
+External model weights, datasets, Git LFS objects, git submodules, files omitted for size, and original upstream commit history may not be included.
