@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/facebookresearch/CutLER.git
+Upstream commit: cca0a270cf68399efc8fd50df426b6d806e39416
+Imported as: shallow snapshot
