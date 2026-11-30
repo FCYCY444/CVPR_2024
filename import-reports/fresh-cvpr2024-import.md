@@ -11,3 +11,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: mavrec-code | https://github.com/MAVREC/mavrec-code.git | upstream `9d74ea7147dc91172c8db7b6f31d258a4bfc1d4b` | license: CC BY 4.0（上游 LICENSE.txt）
 - **Omitted file >20 MiB**: InstaGen/data/captions_val2014.json
 - **IMPORTED**: InstaGen | https://github.com/fcjian/InstaGen.git | upstream `32d16a27098bcfbca270d2099481de7ff4618238` | license: MIT
+- **IMPORTED**: WildlifeMapper | https://github.com/UCSB-VRL/WildlifeMapper.git | upstream `0a2d7b93f8e523ceb53ecd799a7636c6a713f951` | license: MIT
