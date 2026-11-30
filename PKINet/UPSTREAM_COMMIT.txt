@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/NUST-Machine-Intelligence-Laboratory/PKINet.git
+Upstream commit: a14f606a73296f081856eeef2eb59d5643de68e6
+Imported as: shallow snapshot
