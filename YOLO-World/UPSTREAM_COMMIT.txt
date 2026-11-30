@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/AILab-CVC/YOLO-World.git
+Upstream commit: 4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b
+Imported as: shallow snapshot
