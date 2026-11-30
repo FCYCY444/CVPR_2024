@@ -41,3 +41,9 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: InSeg | https://github.com/why19991/InSeg.git | upstream `d45ebeb795776d60373c4031b163e2efd693000b` | license: MIT
 - **IMPORTED**: DDFP | https://github.com/Gavinwxy/DDFP.git | upstream `7956c72628218e50be8190dc5aa456b99cbc025e` | license: Apache-2.0
 - **IMPORTED**: CutLER | https://github.com/facebookresearch/CutLER.git | upstream `cca0a270cf68399efc8fd50df426b6d806e39416` | license: CC BY-NC-SA 4.0（非商业、相同方式共享）
+- **Omitted file >20 MiB**: EfficientSAM/weights/efficient_sam_vitt.pt
+- **Omitted file >20 MiB**: EfficientSAM/weights/efficient_sam_vitt.onnx
+- **Omitted file >20 MiB**: EfficientSAM/weights/efficient_sam_vitt_encoder.onnx
+- **Omitted file >20 MiB**: EfficientSAM/weights/efficient_sam_vits.pt.zip
+- **Omitted file >20 MiB**: EfficientSAM/torchscripted_model/efficient_sam_vitt_torchscript.pt
+- **IMPORTED**: EfficientSAM | https://github.com/yformer/EfficientSAM.git | upstream `d525f622e6f640acf5a0fc37c7ca1f243da5bde0` | license: Apache-2.0

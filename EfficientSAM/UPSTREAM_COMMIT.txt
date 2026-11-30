@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/yformer/EfficientSAM.git
+Upstream commit: d525f622e6f640acf5a0fc37c7ca1f243da5bde0
+Imported as: shallow snapshot
