@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/msohaildanish/DivAlign.git
+Upstream commit: f5218ab35f9833fa28ddf201993ce24728349f85
+Imported as: shallow snapshot

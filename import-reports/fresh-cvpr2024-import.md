@@ -5,3 +5,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: PKINet | https://github.com/NUST-Machine-Intelligence-Laboratory/PKINet.git | upstream `a14f606a73296f081856eeef2eb59d5643de68e6` | license: Apache-2.0
 - **IMPORTED**: FADC | https://github.com/Linwei-Chen/FADC.git | upstream `923102e6344d9b90ec427cb15201efd514bf316e` | license: Apache-2.0
 - **IMPORTED**: YOLO-World | https://github.com/AILab-CVC/YOLO-World.git | upstream `4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b` | license: GPL-3.0
+- **IMPORTED**: DivAlign | https://github.com/msohaildanish/DivAlign.git | upstream `f5218ab35f9833fa28ddf201993ce24728349f85` | license: MIT
