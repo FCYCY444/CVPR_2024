@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/Gumpest/FreeKD.git
+Upstream commit: e0874f5da980e762577cfb472e76d895ef7261a8
+Imported as: shallow snapshot
