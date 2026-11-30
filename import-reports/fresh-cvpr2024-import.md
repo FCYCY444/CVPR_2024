@@ -34,3 +34,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: S4Former | https://github.com/JoyHuYY1412/S4Former.git | upstream `2fe87ec639678b2787ce36e6603d6ab8f2ea7134` | license: Apache-2.0
 - **IMPORTED**: MFP | https://github.com/cwlee00/MFP.git | upstream `502b2f1879362cbe87dcc575dd495ea0f6465713` | license: Apache-2.0
 - **IMPORTED**: SegNext | https://github.com/uncbiag/SegNext.git | upstream `4c45ce8bfa8d3121d36d71f0ff263555805dad89` | license: MIT
+- **IMPORTED**: VSCode | https://github.com/Sssssuperior/VSCode.git | upstream `d0ec32e2f1b2dfd4153afcf2d807476fe2c0ead4` | license: MIT
