@@ -1,0 +1,3 @@
+Upstream repository: https://github.com/ysj9909/SHViT.git
+Upstream commit: 6a729ccf18e0b941714b529638bd3d9bacebcef0
+Imported as: shallow snapshot

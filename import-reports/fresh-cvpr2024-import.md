@@ -20,3 +20,4 @@ Source snapshots from two uploaded November 30, 2026 lists. Individual upstream 
 - **IMPORTED**: RepViT | https://github.com/THU-MIG/RepViT.git | upstream `298f42075eda5d2e6102559fad260c970769d34e` | license: Apache-2.0
 - **IMPORTED**: PPAL | https://github.com/ChenhongyiYang/PPAL.git | upstream `15875ed7a524675bc6daeba79b3716a0abca2b64` | license: Apache-2.0
 - **IMPORTED**: point2rbox-mmrotate | https://github.com/VisionXLab/point2rbox-mmrotate.git | upstream `97b793577199e80f85f199b6bffb99b03017c4f4` | license: Apache-2.0
+- **IMPORTED**: SHViT | https://github.com/ysj9909/SHViT.git | upstream `6a729ccf18e0b941714b529638bd3d9bacebcef0` | license: MIT
