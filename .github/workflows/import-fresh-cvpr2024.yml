@@ -1,0 +1,132 @@
+name: Import clean CVPR 2024 licensed source snapshots
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/import-fresh-cvpr2024.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cvpr2024-clean-source-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out collection
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Import only 38 licensed projects, pushing one at a time
+        shell: bash
+        env:
+          GIT_LFS_SKIP_SMUDGE: "1"
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p import-reports
+          report="import-reports/fresh-cvpr2024-import.md"
+          if [ ! -f "$report" ]; then
+            printf '# Fresh CVPR 2024 source import report\n\n' > "$report"
+            printf 'Source snapshots from two uploaded November 30, 2026 lists. Individual upstream scripts are never executed.\n\n' >> "$report"
+          fi
+          imported=0
+          failures=0
+          while IFS='|' read -r folder url license || [ -n "$folder" ]; do
+            [ -n "$folder" ] || continue
+            echo "::group::Import $folder"
+            if [ ! -f "$folder/SOURCE.md" ]; then
+              echo "No expected SOURCE.md file for $folder; stopping to avoid writing elsewhere"
+              exit 1
+            fi
+            if [ -f "$folder/UPSTREAM_COMMIT.txt" ]; then
+              echo "Already imported $folder; skipped"
+              echo "::endgroup::"
+              continue
+            fi
+            scratch="$(mktemp -d)"
+            cloned=0
+            for attempt in 1 2 3; do
+              if git -c core.hooksPath=/dev/null clone --quiet --depth 1 --single-branch --filter=blob:none "$url" "$scratch/upstream"; then
+                cloned=1
+                break
+              fi
+              rm -rf "$scratch/upstream"
+              sleep "$((attempt * 5))"
+            done
+            if [ "$cloned" -ne 1 ]; then
+              printf -- '- **FAILED clone**: %s | %s\n' "$folder" "$url" >> "$report"
+              failures=$((failures + 1))
+              rm -rf "$scratch"
+              echo "::endgroup::"
+              continue
+            fi
+            if ! find "$scratch/upstream" -maxdepth 1 -type f | grep -Eiq '/(LICENSE|LICENCE|COPYING)(\..*)?$'; then
+              printf -- '- **SKIPPED missing top-level license**: %s | %s\n' "$folder" "$url" >> "$report"
+              failures=$((failures + 1))
+              rm -rf "$scratch"
+              echo "::endgroup::"
+              continue
+            fi
+            sha="$(git -C "$scratch/upstream" rev-parse HEAD)"
+            rm -rf "$scratch/upstream/.git"
+            while IFS= read -r file; do
+              [ -n "$file" ] || continue
+              rel="${file#"$scratch/upstream/"}"
+              printf -- '- **Omitted file >20 MiB**: %s/%s\n' "$folder" "$rel" >> "$report"
+              rm -f -- "$file"
+            done < <(find "$scratch/upstream" -type f -size +20M -print)
+            cp "$folder/SOURCE.md" "$scratch/SOURCE.md"
+            cp -a "$scratch/upstream/." "$folder/"
+            cp "$scratch/SOURCE.md" "$folder/SOURCE.md"
+            printf 'Upstream repository: %s\nUpstream commit: %s\nImported as: shallow snapshot\n' "$url" "$sha" > "$folder/UPSTREAM_COMMIT.txt"
+            printf -- '- **IMPORTED**: %s | %s | upstream `%s` | license: %s\n' "$folder" "$url" "$sha" "$license" >> "$report"
+            git add -f -- "$folder"
+            git add -- "$report"
+            if ! git diff --cached --quiet; then
+              git commit --quiet -m "Import permitted CVPR 2024 source: $folder"
+              pushed=0
+              for attempt in 1 2 3 4 5; do
+                if git push origin HEAD:main; then
+                  pushed=1
+                  break
+                fi
+                echo "Push failed for $folder, retry $attempt"
+                sleep "$((attempt * 10))"
+              done
+              if [ "$pushed" -ne 1 ]; then
+                echo "Unable to push $folder; stopping to avoid misleading result"
+                exit 1
+              fi
+            fi
+            imported=$((imported + 1))
+            rm -rf "$scratch"
+            echo "::endgroup::"
+          done < .github/fresh-cvpr2024-import.tsv
+          printf '\nThe 25 other projects are link-only due to unverified or restricted redistribution terms.\n' >> "$report"
+          printf 'External model weights, datasets, Git LFS objects, git submodules, files omitted for size, and original upstream commit history may not be included.\n' >> "$report"
+          git add -- "$report"
+          if ! git diff --cached --quiet; then
+            git commit --quiet -m "Finalize fresh CVPR 2024 import report"
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              sleep "$((attempt * 10))"
+            done
+            if [ "$pushed" -ne 1 ]; then
+              echo "Unable to push final import report"
+              exit 1
+            fi
+          fi
+          echo "Successfully imported $imported source snapshots; clone/license errors: $failures"
+          if [ "$failures" -gt 0 ]; then
+            exit 1
+          fi
